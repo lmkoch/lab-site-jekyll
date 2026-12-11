@@ -33,15 +33,15 @@ profiles:
         image: tim_square.png
         content: people/tim_fluehmann.md
         image_circular: true # crops the image to make it circular
-  - title: Master students
+  - title: Master students and research assistants
     profiles:
-    - align: left
-      image: mareen_kalis.png
-      content: people/mareen_kalis.md
-      image_circular: true # crops the image to make it circular
     - align: left
       image: person_placeholder.png
       content: people/olgierd_knurek.md
+      image_circular: true # crops the image to make it circular
+    - align: left
+      image: maria_jannibelli.png
+      content: people/maria_jannibelli.md
       image_circular: true # crops the image to make it circular
 
 # profiles:
@@ -99,6 +99,7 @@ profiles:
 Alumni:
 ------
 
+* Mareen Kalis (2026, master thesis)
 * Nicolas Wyss (2026, master thesis)
 * Fabian Hüni (2026, master thesis)
 * Abdelrahman Faqieh (2026, master thesis)

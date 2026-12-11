@@ -11,9 +11,13 @@ nav_order: 6
 
 ### PhD and postdoc positions
 
-- [PhD in Machine Learning in Medicine](https://jobs.unibe.ch/job-vacancies/phd-in-machine-learning-in-medicine/6a1bff95-646a-4364-bcbc-44573750bc5f) (applications received by **30 November 2026** receive full consideration)
+We currently do not have any open positions. All PhD and postdoc positions in our lab are advertised on this page, so please check back here for future openings.
 
-Applications are accepted only via the University of Bern online portal ("Apply" button in the advertisement). Applications sent by email are not considered. Please read the FAQ below before contacting us: questions answered here will not receive an individual reply.
+We receive a large number of enquiries, so we kindly ask that you do not contact us about PhD positions while none are advertised here. Unfortunately, we are unable to respond to unsolicited applications. Thank you for your interest in our lab and for your understanding!
+
+If you are a student at the University of Bern looking for a Master's thesis, please see our [thesis projects]({{ '/students/' | relative_url }}).
+
+<!-- FAQ for PhD position 2026, kept for reuse:
 
 ### Frequently Asked Questions
 
@@ -124,6 +128,8 @@ Applications are accepted only via the University of Bern online portal ("Apply"
   <summary><strong>Should I read something to prepare?</strong></summary>
   <p>No specific preparation is needed to apply. If you are interested, our <a href="https://scholar.google.com/citations?hl=en&user=R0iwuiIAAAAJ&view_op=list_works&sortby=pubdate">recent publications</a> give a good impression of the lab's research.</p>
 </details>
+
+-->
 
 <!-- - [PhD in Machine Learning for Medical Wearable Data](https://ohws.prospective.ch/public/v1/jobs/b5d5c7da-8e4f-4711-a979-b2e91eb761f3)
 
